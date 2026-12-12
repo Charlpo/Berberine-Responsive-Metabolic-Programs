@@ -1,0 +1,12 @@
+accession	public_record	role
+GSE56440	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE56440	Time-resolved perturbation
+GSE164562	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164562	Independent perturbation
+GSE176171	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE176171	Primary adipose atlas
+SCP1376	https://singlecell.broadinstitute.org/single_cell/study/SCP1376	Primary adipose atlas portal
+GSE281356	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE281356	Independent adipose atlas
+GSE253305	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253305	Clinical development cohort
+GSE174475	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE174475	Independent clinical cohort
+GSE94752	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94752	Independent functional phenotype cohort
+GSE20950	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20950	Clinical sensitivity cohort
+GSE165932	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165932	Clinical sensitivity cohort
+GSE245948	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE245948	Metadata availability audit
